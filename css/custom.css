@@ -1605,3 +1605,37 @@ body.vs-modal-open {
 		height: 40px;
 	}
 }
+
+
+/* Semantic Breadcrumb Navigation */
+.vs-breadcrumb {
+	margin: 0 0 1rem;
+	font-size: 0.875rem;
+	line-height: 1.5;
+	color: var(--color-text-muted, #666);
+}
+.vs-breadcrumb__list {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	gap: 0.25rem;
+}
+.vs-breadcrumb__item + .vs-breadcrumb__item::before {
+	content: "›";
+	margin: 0 0.35rem 0 0.15rem;
+	opacity: 0.6;
+}
+.vs-breadcrumb__item a {
+	color: inherit;
+	text-decoration: none;
+}
+.vs-breadcrumb__item a:hover {
+	text-decoration: underline;
+}
+.vs-breadcrumb__item--current {
+	font-weight: 500;
+	opacity: 0.85;
+}

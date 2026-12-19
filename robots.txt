@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ticket-cua-toi/
+Disallow: /homepage/
+Disallow: /lich-bao-tri-ngay-*
+Disallow: /vi-tri-quang-cao/
+
+Sitemap: https://vangson.info/sitemap.xml
