@@ -1639,3 +1639,55 @@ body.vs-modal-open {
 	font-weight: 500;
 	opacity: 0.85;
 }
+
+
+/* Center images, captions, and "Đọc thêm" blocks across all posts */
+.post__content .has-text-align-center {
+	text-align: center !important;
+}
+
+.post__content figure,
+.post__content .wp-block-image,
+.post__content .wp-block-image figure {
+	display: block;
+	margin: 1.5rem auto;
+	text-align: center !important;
+}
+
+.post__content figure img,
+.post__content .wp-block-image img {
+	display: block;
+	margin: 0 auto;
+}
+
+.post__content figcaption,
+.post__content .wp-element-caption {
+	display: block;
+	text-align: center !important;
+	margin-top: 0.65rem;
+	font-size: 0.9rem;
+	font-style: italic;
+	color: var(--color-text-muted, #666);
+	line-height: 1.5;
+}
+
+.post__content .vs-read-more {
+	text-align: center !important;
+	margin: 1.25rem auto;
+}
+
+.post__content .vs-read-more h4 {
+	text-align: center !important;
+	margin-bottom: 0.5rem;
+}
+
+.post__content .vs-read-more ul {
+	list-style: none;
+	padding-left: 0;
+	margin: 0.35rem auto 0;
+	text-align: center;
+}
+
+.post__content .vs-read-more li {
+	margin: 0.25rem 0;
+}
